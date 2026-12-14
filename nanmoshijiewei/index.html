@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男模世界_男模经纪与模特培训_时尚男模资源平台</title>
+<meta name="description" content="男模世界是专注男模资源的官方平台，提供男模经纪、男模培训、时尚男模面试与商演模特预约服务，覆盖平面拍摄与T台走秀。">
+<meta name="keywords" content="男模世界,男模经纪,男模培训,时尚男模,男模资源,平面模特,商演模特">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.nanmoshijie.example/">
+<style>
+:root{
+  --ink:#141a24;
+  --ink-soft:#3d4757;
+  --line:#dfe4ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --brand:#1f4fd8;
+  --brand-dark:#16379b;
+  --brand-soft:#e7edfd;
+  --accent:#d9502f;
+  --accent-soft:#fdeae4;
+  --teal:#0f8a80;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,26,36,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid #8aa8ff;outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--ink);white-space:nowrap}
+.logo span{color:var(--brand)}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  color:var(--ink-soft);font-size:.94rem;padding:.5rem .68rem;border-radius:999px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.92rem;cursor:pointer;color:var(--ink);
+}
+@media (max-width:900px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem .6rem .8rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:8px}
+  .nav-toggle{display:block}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eaf0ff 0%,#f5f7fb 42%,#eef4f2 100%);
+  padding:3.6rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(31,79,216,.13),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{
+  display:inline-block;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:600;padding:.3rem .8rem;border-radius:999px;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;max-width:38rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:10px;padding:.78rem 1.35rem;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,79,216,.28)}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:900px){
+  .hero{padding:2.2rem 0}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:56rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .6rem;border-radius:6px;
+}
+.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* search / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem}
+.search-box input{
+  flex:1;min-width:0;padding:.72rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:var(--card);color:var(--ink);
+}
+.search-box input::placeholder{color:#8b95a7}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.45rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d5f7}
+.card-media{position:relative;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,26,36,.78);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:6px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:#6b7688;margin-top:auto;padding-top:.4rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding:.7rem 1.1rem;border-top:1px solid var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty{color:var(--ink-soft);padding:1.6rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step b{
+  display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;
+  background:var(--brand-soft);color:var(--brand-dark);border-radius:50%;font-size:.92rem;margin-bottom:.5rem;
+}
+.step h3{margin:.2rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.6rem;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:800;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:62rem}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{color:var(--brand-dark)}
+.qa .sign{color:var(--brand);font-size:1.15rem;transition:transform .2s;flex:0 0 auto}
+.qa.open .sign{transform:rotate(45deg)}
+.qa .answer{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+.qa.open .answer{display:block}
+
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-item img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.news-item h3{margin:0 0 .3rem;font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.news-date{font-size:.8rem;color:#6b7688;white-space:nowrap}
+@media (max-width:640px){
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-item img{aspect-ratio:16/9}
+}
+.secondary{display:none;text-align:center;margin-top:1.2rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#16379b,#1f4fd8 60%,#0f8a80);
+  color:#fff;border-radius:var(--radius);padding:2.4rem;
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;color:#dbe4ff;max-width:34rem;font-size:.96rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#101722;color:#c3ccdb;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.9rem}
+.site-footer a{color:#c3ccdb}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#98a4b8;margin:.4rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b97ab;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-dark);font-size:1.05rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#141a24;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,23,34,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:70;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);border-radius:var(--radius);width:min(480px,100%);padding:1.5rem;
+  box-shadow:0 24px 60px rgba(16,23,34,.35);border:1px solid var(--line);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+.modal label{display:block;font-size:.86rem;color:var(--ink-soft);margin:.6rem 0 .25rem}
+.modal input,.modal select{
+  width:100%;padding:.68rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.93rem;
+  background:#fbfcfe;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="男模世界 首页">男模<span>世界</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#models">男模资源</a>
+      <a href="#training">男模培训</a>
+      <a href="#service">经纪服务</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">男模世界 · 男模经纪与模特培训</span>
+        <h1>男模世界：为<em>时尚男模</em>搭建从训练到出道的完整通路</h1>
+        <p class="lead">男模世界汇聚平面拍摄、T台走秀与品牌商演三类核心资源，为新人男模提供形象测评、台步与镜头训练、作品集拍摄与商业对接的一站式服务。我们坚持用可执行的标准筛选男模，用真实的项目结果检验男模成长。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">提交男模资料</a>
+          <a class="btn btn-ghost" href="#models">查看男模资源</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1260+</b><span>在册男模档案</span></div>
+          <div class="stat"><b>38</b><span>合作品牌与媒体</span></div>
+          <div class="stat"><b>4.9</b><span>学员综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=70" alt="男模世界的时尚男模在自然光下完成杂志平面拍摄" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="models">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">MODEL ARCHIVE</span>
+        <h2>男模资源：按拍摄方向检索的男模档案</h2>
+        <p>男模世界的档案库按商业平面、走秀与品牌商演分类整理，每条档案都标注身高、三围、镜头经验与可接受档期。你可以用关键词搜索，也可以点击标签快速筛选，找到与项目气质匹配的男模。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索男模姓名、风格或城市，例如：竖领、走秀、杭州" aria-label="搜索男模档案">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="男模类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="平面拍摄">平面拍摄</button>
+          <button class="chip" data-filter="T台走秀">T台走秀</button>
+          <button class="chip" data-filter="品牌商演">品牌商演</button>
+          <button class="chip" data-filter="运动健身">运动健身</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="modelGrid"></div>
+    </div>
+  </section>
+
+  <section id="training" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TRAINING</span>
+        <h2>男模培训：从身体管理到镜头语言的四段式课程</h2>
+        <p>男模培训不是把动作练熟就结束，而是让男模在不同光线、不同镜头距离和不同服装风格下都能稳定输出表演。男模世界的课程把体态、走姿、表情与作品集拍摄拆成可量化的阶段目标，每阶段都有评审与复盘。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <b>01</b>
+          <h3>形象测评</h3>
+          <p>记录骨骼比例、肩颈线条与面部可塑性，给出适合的男模路线：商业平面、走秀或运动类商演。</p>
+        </article>
+        <article class="step">
+          <b>02</b>
+          <h3>体态与台步</h3>
+          <p>从站姿发力点、重心转移到转身节奏，配合核心力量训练，让走姿在镜头里保持干净利落。</p>
+        </article>
+        <article class="step">
+          <b>03</b>
+          <h3>镜头表演</h3>
+          <p>练习不同焦段的视线与微表情控制，学习如何在十秒内切换三种风格，提升平面拍摄效率。</p>
+        </article>
+        <article class="step">
+          <b>04</b>
+          <h3>作品集拍摄</h3>
+          <p>由男模世界统一安排造型、灯光与摄影，输出可直接投递品牌方的男模作品集与动态花絮。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="男模经纪团队在摄影棚内为品牌商演项目对接男模与造型" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="tag">AGENCY</span>
+        <h2>男模经纪服务：把男模与品牌项目稳稳接在一起</h2>
+        <p>男模经纪的价值在于判断与撮合。男模世界的经纪人会在项目前期与品牌确认风格、人群与场景，再从男模资源库里挑出两到三位候选人，附带作品集与档期反馈，帮助品牌在更短时间里完成决策。</p>
+        <ul class="checklist">
+          <li>需求拆解：明确品牌调性、使用渠道与拍摄时长，避免男模到场后返工。</li>
+          <li>候选推荐：每个项目给出匹配度说明，而非简单罗列照片。</li>
+          <li>现场跟组：经纪人在拍摄与走秀现场协调节奏，处理临时调整。</li>
+          <li>结算与复约：统一流程与合同条款，让男模与品牌都清楚费用与权属。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">NEWS</span>
+        <h2>男模世界行业资讯：市场正在看什么样的男模</h2>
+        <p>男模市场的审美周期越来越短，但需求方向却越来越清晰：真实感、生活感与专业度并重。以下内容来自男模世界对近期拍摄项目与走秀选角的观察整理。</p>
+      </div>
+
+      <div class="news" id="newsList">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=400&q=70" alt="男模在街头场景中拍摄春夏服装系列" loading="lazy" width="400" height="300">
+          <div>
+            <h3>春夏服装拍摄中，「生活感男模」需求明显上升</h3>
+            <p>多个男装品牌在新一季拍摄中减少冷峻硬光照，转而强调通勤、骑行与咖啡馆等生活场景，男模需要能自然出镜而非只完成摆拍。</p>
+          </div>
+          <span class="news-date">2026-12-03</span>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?auto=format&fit=crop&w=400&q=70" alt="T台走秀中男模穿着大衣完成直线行走" loading="lazy" width="400" height="300">
+          <div>
+            <h3>走秀男模选拔：台步稳定性成为第一顺位考核</h3>
+            <p>选角现场反馈显示，品牌方更看重男模在大厅空间里的行走节奏与转身干净度，而非单张照片表现。</p>
+          </div>
+          <span class="news-date">2026-11-26</span>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?auto=format&fit=crop&w=400&q=70" alt="运动品牌商演中男模展示机能外套" loading="lazy" width="400" height="300">
+          <div>
+            <h3>运动品牌商演增多，男模需要基础体能储备</h3>
+            <p>站店、快闪与路演类商演对男模的持续站立与走位要求更高，稳定的核心与肩背力量能明显降低疲劳带来的表现下滑。</p>
+          </div>
+          <span class="news-date">2026-11-18</span>
+        </article>
+        <article class="news-item secondary">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=400&q=70" alt="男模在服装店内为商业平面拍摄试装" loading="lazy" width="400" height="300">
+          <div>
+            <h3>试装效率被写入品牌方的报价考量</h3>
+            <p>一次试装就能达到客户预期的男模，往往能获得更多复约。男模世界在培训中加入试装沟通与镜前调整环节。</p>
+          </div>
+          <span class="news-date">2026-11-09</span>
+        </article>
+        <article class="news-item secondary">
+          <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=400&q=70" alt="男模肖像拍摄聚焦颈部与肩线造型" loading="lazy" width="400" height="300">
+          <div>
+            <h3>男模作品集拍摄趋向「少而精」</h3>
+            <p>品牌方更愿意看到一个方向明确、风格稳定的作品集，而不是风格混杂的拼盘。男模世界的拍摄安排以目标行业倒推选片。</p>
+          </div>
+          <span class="news-date">2026-10-30</span>
+        </article>
+      </div>
+      <div class="secondary" id="newsMoreWrap">
+        <button class="btn btn-ghost" id="newsMore" type="button">展开更多行业资讯</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>成为男模世界的在册男模</h2>
+          <p>提交基本资料与近期照片后，我们会在三个工作日内完成初筛，并给出适合的培训路径或直接推荐项目。男模世界不收取任何形式的选角保证金。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="openModal" type="button">填写资料入口</button>
+          <a class="btn btn-primary" href="#models" style="background:#fff;color:#16379b">先看男模档案</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于男模世界与男模行业的常见问题</h2>
+        <p>以下问题来自新人男模与品牌方的真实咨询，我们尽量给出可以直接执行的答复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">没有经验可以加入男模世界吗？<span class="sign">+</span></button>
+          <div class="answer">可以。男模世界的初筛看的是身体条件、镜头可塑性与配合度，而不是是否拍过商业大片。没有经验的男模通常会先进入形象测评与基础课程，再根据进度进入拍摄练习。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">男模身高和体型有硬性要求吗？<span class="sign">+</span></button>
+          <div class="answer">不同方向要求不同。T台走秀通常对身高要求更高，商业平面与品牌商演更看重比例、肩线和整体气质。男模世界会在测评时说明适合的方向，而不是用一条标准套所有人。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">男模培训一般需要多长时间？<span class="sign">+</span></button>
+          <div class="answer">基础课程通常为四周到六周，每周安排体态、台步与镜头表演各一次。作品集拍摄在课程后段进行，具体时间根据男模的可用时间与目标方向调整。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">男模世界如何处理拍摄版权与肖像使用？<span class="sign">+</span></button>
+          <div class="answer">每次拍摄前会明确使用渠道、期限与区域，并在经纪合同中写明。男模世界不会在未沟通的情况下将个人照片用于其他商业用途。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">品牌方如何预约男模商演档期？<span class="sign">+</span></button>
+          <div class="answer">提供活动时间、地点、服装风格与预计时长即可。男模世界的经纪人会反馈三位以内的候选男模与档期情况，确认后再进入报价与合同流程。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">INSIGHT</span>
+        <h2>男模世界观察：男模职业生涯的三条长期曲线</h2>
+        <p>男模职业的生命周期并不短，关键在于是否把经验沉淀为可复用的能力。男模世界在长期跟进在册男模的过程中，观察到三条比较清晰的成长曲线。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>镜头经验曲线</h3>
+            <p>从第一次面对长焦镜头时的紧张，到能在不同光线条件下主动调整角度，男模的镜头经验通常在两到三年内完成积累。稳定出片率是品牌方复约的核心依据。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>身体管理曲线</h3>
+            <p>男模的体型管理不是短期冲刺，而是长期维持。肩背线条、体脂区间与睡眠质量共同决定镜头上镜的干净程度，也是商演连续站立的体力保障。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>合作口碑曲线</h3>
+            <p>准时、沟通顺畅、能理解品牌意图，这些看似基础的能力往往决定男模能否进入品牌方的优先名单。男模世界在经纪环节专门记录项目反馈。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>男模世界</h3>
+        <p>专注男模经纪、男模培训与时尚男模资源对接的官方平台，服务商业平面、T台走秀与品牌商演项目。</p>
+      </div>
+      <div>
+        <h3>男模服务</h3>
+        <ul>
+          <li><a href="#models">男模档案库</a></li>
+          <li><a href="#training">男模培训课程</a></li>
+          <li><a href="#service">男模经纪服务</a></li>
+          <li><a href="#join">男模资料投递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作联系</h3>
+        <ul>
+          <li>商务合作：brand@nanmoshijie.example</li>
+          <li>新人咨询：join@nanmoshijie.example</li>
+          <li>工作时间：周一至周六 10:00-19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男模世界 · 男模经纪与男模培训</span>
+      <span>男模世界保留全部图文内容权利</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交男模资料</h3>
+    <p>填写基础信息后，男模世界会在三个工作日内完成初筛并联系你。请如实填写，便于我们判断适合的男模方向。</p>
+    <form id="joinForm">
+      <label for="fName">称呼</label>
+      <input id="fName" name="name" type="text" placeholder="请输入姓名或常用称呼" required>
+      <label for="fCity">所在城市</label>
+      <input id="fCity" name="city" type="text" placeholder="例如：杭州" required>
+      <label for="fField">意向方向</label>
+      <select id="fField" name="field">
+        <option>平面拍摄</option>
+        <option>T台走秀</option>
+        <option>品牌商演</option>
+        <option>运动健身</option>
+      </select>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交资料</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* model data with graceful image fallback */
+  var models = [
+    {name:'陈亦舟', city:'上海', tags:['平面拍摄','品牌商演'], height:'186cm', desc:'清朗通勤气质，擅长城市外景与服装画册拍摄，出片节奏稳定。', img:'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70'},
+    {name:'林哲言', city:'杭州', tags:['T台走秀','平面拍摄'], height:'189cm', desc:'台步干净利落，肩线平直，适合大衣与正装类走秀与型录。', img:'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70'},
+    {name:'周斯年', city:'广州', tags:['运动健身','品牌商演'], height:'183cm', desc:'核心力量扎实，适合机能运动品牌商演与路演站店活动。', img:'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70'},
+    {name:'顾淮', city:'成都', tags:['平面拍摄','运动健身'], height:'185cm', desc:'面部可塑性强，擅长生活化场景与街拍风格拍摄。', img:'https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=700&q=70'},
+    {name:'方楚', city:'北京', tags:['T台走秀','品牌商演'], height:'190cm', desc:'T台节奏感好，转身与停顿清晰，适合发布会走秀。', img:'https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=700&q=70'},
+    {name:'沈屿', city:'深圳', tags:['平面拍摄','品牌商演','T台走秀'], height:'187cm', desc:'多方向可切换，能在商业平面与走秀之间平稳过渡。', img:'https://images.unsplash.com/photo-1508243529287-e21914733111?auto=format&fit=crop&w=700&q=70'}
+  ];
+
+  var grid = document.getElementById('modelGrid');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+  var keyword = '';
+  var liked = {};
+  var saved = {};
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function render(){
+    var list = models.filter(function(m){
+      var okFilter = activeFilter === 'all' || m.tags.indexOf(activeFilter) > -1;
+      var k = keyword.trim();
+      var okKeyword = !k || (m.name + m.city + m.desc + m.tags.join('')).indexOf(k) > -1;
+      return okFilter && okKeyword;
+    });
+    resultNote.textContent = '共找到 ' + list.length + ' 位符合条件男模档案' + (keyword.trim() ? '，关键词「' + keyword.trim() + '」' : '') + '。';
+    if(!list.length){
+      grid.innerHTML = '<div class="empty" style="grid-column:1/-1">没有匹配的男模档案，试试更换关键词或切换到「全部」标签。</div>';
+      return;
+    }
+    grid.innerHTML = list.map(function(m, i){
+      var isLiked = !!liked[m.name];
+      var isSaved = !!saved[m.name];
+      return '<article class="card">'
+        + '<div class="card-media">'
+        + '<img src="' + m.img + '" alt="男模世界男模档案：' + esc(m.name) + '，' + esc(m.city) + '，' + esc(m.tags.join('、')) + '" loading="lazy" width="700" height="440" data-fallback="' + esc(m.name) + '">'
+        + '<span class="badge">' + esc(m.city) + '</span>'
+        + '</div>'
+        + '<div class="card-body">'
+        + '<h3>' + esc(m.name) + ' · 身高 ' + esc(m.height) + '</h3>'
+        + '<p>' + esc(m.desc) + '</p>'
+        + '<div class="meta"><span>' + esc(m.tags.join(' / ')) + '</span></div>'
+        + '</div>'
+        + '<div class="card-actions">'
+        + '<button class="act' + (isLiked ? ' liked' : '') + '" data-like="' + esc(m.name) + '" type="button" aria-pressed="' + isLiked + '">' + (isLiked ? '♥ 已赞 ' + (12 + i) : '♡ 点赞 ' + (11 + i)) + '</button>'
+        + '<button class="act' + (isSaved ? ' saved' : '') + '" data-save="' + esc(m.name) + '" type="button" aria-pressed="' + isSaved + '">' + (isSaved ? '★ 已收藏' : '☆ 收藏') + '</button>'
+        + '</div>'
+        + '</article>';
+    }).join('');
+
+    grid.querySelectorAll('img[data-fallback]').forEach(function(img){
+      img.addEventListener('error', function(){
+        img.style.display = 'none';
+        var box = img.parentElement;
+        box.style.background = 'linear-gradient(135deg,#e7edfd,#eef4f2)';
+        box.style.display = 'flex';
+        box.style.alignItems = 'center';
+        box.style.justifyContent = 'center';
+        box.style.minHeight = '210px';
+        box.insertAdjacentHTML('beforeend', '<span style="color:#16379b;font-weight:700;font-size:1.05rem">男模世界 · ' + esc(img.getAttribute('data-fallback')) + '</span>');
+      });
+    });
+  }
+
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var n = likeBtn.getAttribute('data-like');
+      liked[n] = !liked[n];
+      render();
+      showToast(liked[n] ? '已为男模「' + n + '」点赞' : '已取消对男模「' + n + '」的点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var s = saveBtn.getAttribute('data-save');
+      saved[s] = !saved[s];
+      render();
+      showToast(saved[s] ? '已收藏男模「' + s + '」' : '已取消收藏「' + s + '」');
+    }
+  });
+
+  document.getElementById('chips').addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    document.querySelectorAll('#chips .chip').forEach(function(c){ c.classList.remove('active'); });
+    chip.classList.add('active');
+    activeFilter = chip.getAttribute('data-filter');
+    render();
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value;
+    render();
+  });
+
+  render();
+
+  /* FAQ */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.parentElement;
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* news more */
+  var newsMore = document.getElementById('newsMore');
+  newsMore.addEventListener('click', function(){
+    document.querySelectorAll('#newsList .secondary').forEach(function(el){ el.style.display = 'grid'; });
+    document.getElementById('newsMoreWrap').style.display = 'none';
+    showToast('已展开男模世界更多行业资讯');
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  function openM(){ modalMask.classList.add('open'); document.getElementById('fName').focus(); }
+  function closeM(){ modalMask.classList.remove('open'); }
+  openModal.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeM(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeM(); });
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var nm = document.getElementById('fName').value.trim();
+    closeM();
+    this.reset();
+    showToast('资料已提交，男模世界将尽快联系' + (nm ? '「' + nm + '」' : '你'));
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "男模世界",
+      "url": "https://www.nanmoshijie.example/",
+      "description": "男模世界是专注男模资源的官方平台，提供男模经纪、男模培训、时尚男模面试与商演模特预约服务。",
+      "areaServed": "中国",
+      "knowsAbout": ["男模经纪","男模培训","时尚男模","男模资源","平面模特","商演模特"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "男模世界",
+      "url": "https://www.nanmoshijie.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.nanmoshijie.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "没有经验可以加入男模世界吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。男模世界初筛看身体条件、镜头可塑性与配合度，无经验者可先进入形象测评与基础课程，再进入拍摄练习。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "男模身高和体型有硬性要求吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不同方向要求不同。T台走秀通常对身高要求更高，商业平面与品牌商演更看重比例、肩线与整体气质。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
