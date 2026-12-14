@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿竹影视_高清电影电视剧在线观看_影视资源推荐平台</title>
+<meta name="description" content="绿竹影视是专注高清电影、电视剧与热门短剧的在线观影平台，提供热门榜单、专题片单与新片速递，片源清晰、播放顺畅。">
+<meta name="keywords" content="绿竹影视,高清电影,电视剧在线观看,影视资源推荐,热门短剧">
+<meta name="author" content="绿竹影视">
+<meta property="og:title" content="绿竹影视_高清电影电视剧在线观看_影视资源推荐平台">
+<meta property="og:description" content="绿竹影视专注高清电影、电视剧与热门短剧，热门榜单、专题片单、新片速递一站直达。">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="data:text/css,">
+<style>
+:root{
+  --green-900:#0e3b2e;
+  --green-800:#14523f;
+  --green-700:#1c6b52;
+  --green-600:#22835f;
+  --green-500:#2ea373;
+  --green-100:#e4f3ec;
+  --green-050:#f1f9f5;
+  --ink:#17241f;
+  --ink-2:#3d4f48;
+  --ink-3:#657a72;
+  --line:#d8e6df;
+  --paper:#f8fbf9;
+  --white:#ffffff;
+  --amber:#d9862e;
+  --amber-soft:#fdf1e2;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,59,46,.10);
+  --shadow-hover:0 14px 38px rgba(14,59,46,.18);
+  --container:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,4.4vw,2.5rem);}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.22rem);}
+p{margin:0 0 1em;}
+.container{width:min(100% - 2rem,var(--container));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--green-500);color:#fff;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--green-900);flex:none;}
+.brand .logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--green-600),var(--green-900));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;font-weight:700;
+}
+.brand small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-3);letter-spacing:1px;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--green-050);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;color:var(--green-800);font-size:.9rem;cursor:pointer;
+  min-height:42px;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--green-100);color:var(--green-900);}
+.header-search{display:flex;align-items:center;gap:.4rem;flex:none;}
+.header-search input{
+  width:170px;padding:.5rem .7rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.9rem;background:var(--white);color:var(--ink);transition:border-color .2s,width .25s;
+}
+.header-search input:focus{border-color:var(--green-500);width:200px;outline:none;box-shadow:0 0 0 3px var(--green-100);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 12% -10%,rgba(46,163,115,.55),transparent 60%),
+    radial-gradient(900px 500px at 92% 8%,rgba(217,134,46,.32),transparent 62%),
+    linear-gradient(155deg,#0b2f24,#14523f 55%,#1c6b52);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045)1px,transparent 1px);
+  background-size:56px 56px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.6),transparent 85%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;padding:3.6rem 0 3.2rem;align-items:center;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.12em;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.7rem;text-shadow:0 2px 18px rgba(0,0,0,.25);}
+.hero h1 em{font-style:normal;color:#a8e7c7;}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.88);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.5rem 0 1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--green-500);color:#06231a;box-shadow:0 8px 20px rgba(0,0,0,.22);}
+.btn-primary:hover{background:#3fbd88;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.38);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0;}
+.hero-stats li strong{display:block;font-size:1.4rem;color:#fff;}
+.hero-stats li span{font-size:.82rem;color:rgba(255,255,255,.72);}
+
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;}
+.dot-live{width:9px;height:9px;border-radius:50%;background:#5ee2a4;box-shadow:0 0 0 4px rgba(94,226,164,.25);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(94,226,164,.25);}50%{box-shadow:0 0 0 9px rgba(94,226,164,.05);}}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.hero-list li{
+  display:flex;gap:.75rem;align-items:center;padding:.6rem .7rem;border-radius:11px;
+  background:rgba(255,255,255,.07);font-size:.9rem;
+}
+.hero-list .rank{
+  width:26px;height:26px;flex:none;border-radius:8px;display:grid;place-items:center;
+  background:rgba(255,255,255,.16);font-size:.8rem;font-weight:700;color:#fff;
+}
+.hero-list li:nth-child(1) .rank{background:#e8b04b;color:#3a2500;}
+.hero-list li:nth-child(2) .rank{background:#b9cad2;color:#1d2b31;}
+.hero-list li:nth-child(3) .rank{background:#c58a5a;color:#2a1400;}
+.hero-list .meta{color:rgba(255,255,255,.7);font-size:.78rem;margin-left:auto;white-space:nowrap;}
+
+/* ticker */
+.ticker{
+  background:var(--green-900);color:rgba(255,255,255,.85);font-size:.85rem;
+  padding:.55rem 0;overflow:hidden;border-bottom:3px solid var(--green-500);
+}
+.ticker-track{display:flex;gap:2.6rem;white-space:nowrap;animation:ticker 26s linear infinite;}
+.ticker:hover .ticker-track{animation-play-state:paused;}
+@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.ticker-item::before{content:"◆";color:var(--green-500);margin-right:.5rem;font-size:.7rem;}
+
+/* sections */
+.section{padding:3.2rem 0;}
+.section-alt{background:var(--white);border-block:1px solid var(--line);}
+.section-head{max-width:74ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--green-600);
+  background:var(--green-100);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--green-500);}
+.card-figure{position:relative;overflow:hidden;background:var(--green-050);}
+.card-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-figure img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(14,59,46,.86);color:#fff;
+  font-size:.72rem;padding:.2rem .55rem;border-radius:7px;letter-spacing:.04em;
+}
+.badge.amber{background:rgba(217,134,46,.92);color:#2a1400;}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.35rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem;flex:1;}
+.card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.8rem;}
+.tag{font-size:.72rem;color:var(--green-700);background:var(--green-050);border:1px solid var(--green-100);padding:.12rem .5rem;border-radius:6px;}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;border-top:1px dashed var(--line);padding-top:.75rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--green-050);border:1px solid var(--line);
+  color:var(--ink-2);font-size:.82rem;padding:.34rem .62rem;border-radius:8px;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{background:var(--green-100);color:var(--green-900);border-color:var(--green-500);}
+.icon-btn.like.on{background:var(--amber-soft);border-color:var(--amber);color:#8a4f0d;}
+.icon-btn.fav.on{background:var(--green-500);border-color:var(--green-600);color:#04231a;}
+.icon-btn .n{font-variant-numeric:tabular-nums;font-weight:600;}
+.card-foot .time{margin-left:auto;font-size:.78rem;color:var(--ink-3);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center;}
+.filter-bar .hint{font-size:.85rem;color:var(--ink-3);margin-right:.35rem;}
+.chip{
+  font-size:.86rem;padding:.38rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--green-500);color:var(--green-800);}
+.chip[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-800);color:#fff;font-weight:600;}
+.no-result{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:var(--white);color:var(--ink-2);text-align:center;font-size:.94rem;
+}
+.no-result.show{display:block;}
+
+/* feature / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-hover);border:1px solid var(--line);}
+.split-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.7rem;}
+.checklist li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:7px;background:var(--green-100);
+  color:var(--green-700);font-size:.8rem;display:grid;place-items:center;font-weight:700;margin-top:.18rem;
+}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:1.1rem;}
+.timeline::before{content:"";position:absolute;left:11px;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-left:2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:5px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:var(--white);border:3px solid var(--green-500);
+}
+.timeline h3{font-size:1rem;margin-bottom:.15rem;}
+.timeline .date{font-size:.78rem;color:var(--green-600);font-weight:700;letter-spacing:.05em;}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin-bottom:.2rem;}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--green-050);}
+.faq-q .chev{transition:transform .25s;color:var(--green-600);font-size:1.1rem;line-height:1;}
+.faq-item[data-open="true"] .faq-q .chev{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:.93rem;color:var(--ink-2);}
+.faq-item[data-open="true"] .faq-a{max-height:340px;padding:0 1.1rem 1rem;}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--green-800),var(--green-600));
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-hover);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:rgba(255,255,255,.86);margin-bottom:0;}
+.cta-actions{display:flex;flex-direction:column;gap:.65rem;}
+
+/* footer */
+.site-footer{background:#0a2a20;color:rgba(255,255,255,.78);padding:2.8rem 0 1.4rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem;}
+.site-footer a:hover{color:#8be0b6;}
+.footer-brand p{font-size:.88rem;color:rgba(255,255,255,.66);max-width:38ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.55);
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:13px;
+  border:1px solid var(--green-600);background:var(--white);color:var(--green-800);font-size:1.05rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--green-700);color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:var(--green-900);color:#fff;padding:.68rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:var(--shadow-hover);opacity:0;visibility:hidden;transition:.28s;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* mobile nav */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .header-search input{width:140px;}
+  .header-search input:focus{width:160px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;overflow:auto;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;font-size:.98rem;}
+  .header-search input{width:110px;}
+  .header-search input:focus{width:130px;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;padding:1.8rem;}
+  .section{padding:2.4rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .brand small{display:none;}
+}
+@media (max-width:480px){
+  .header-search{display:none;}
+  .hero-stats li strong{font-size:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"绿竹影视",
+  "alternateName":"绿竹影视在线观看",
+  "url":"https://www.lvzhuys.example/",
+  "description":"绿竹影视是专注高清电影、电视剧与热门短剧的在线观影平台，提供热门榜单、专题片单与新片速递。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.lvzhuys.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"绿竹影视",
+    "logo":{"@type":"ImageObject","url":"https://picsum.photos/seed/lvzhu-logo/200/200"}
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="绿竹影视首页">
+      <span class="logo-mark" aria-hidden="true">绿竹</span>
+      <span>绿竹影视<small>LVZHU MOVIE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选片单</a></li>
+        <li><a href="#channels">观影频道</a></li>
+        <li><a href="#why">平台亮点</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="header-search" id="searchForm" role="search" onsubmit="return false;">
+      <label class="sr-only" for="siteSearch">搜索绿竹影视片单</label>
+      <input type="search" id="siteSearch" placeholder="搜索片名或类型" autocomplete="off">
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">绿竹影视 · 高清热播与长尾片单</span>
+        <h1 id="heroTitle">绿竹影视，把<em>高清电影</em>与<em>热门电视剧</em>装进一块屏幕</h1>
+        <p class="hero-lead">从院线新片到年度剧集，从深夜短剧到纪录片专题，绿竹影视以清晰的画质、稳定的播放与克制不打扰的界面，帮你更快找到今晚想看的那一部。片单每日更新，榜单每周刷新，把「找片」的时间省下来留给「看片」。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#channels">进入观影频道</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12000+</strong><span>在线可搜片目</span></li>
+          <li><strong>8 类</strong><span>主题观影频道</span></li>
+          <li><strong>每日 06:00</strong><span>榜单内容刷新</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-labelledby="boardTitle">
+        <h2 id="boardTitle"><span class="dot-live" aria-hidden="true"></span>本周绿竹热播榜</h2>
+        <ul class="hero-list">
+          <li><span class="rank">1</span><span>《长夜微光》单元剧</span><span class="meta">剧集 · 9.1</span></li>
+          <li><span class="rank">2</span><span>《南岸邮差》现实题材</span><span class="meta">电影 · 8.7</span></li>
+          <li><span class="rank">3</span><span>《绿竹物语》治愈短剧</span><span class="meta">短剧 · 8.9</span></li>
+          <li><span class="rank">4</span><span>《潮汐档案》悬疑单元</span><span class="meta">剧集 · 8.5</span></li>
+          <li><span class="rank">5</span><span>《守林人》纪录长片</span><span class="meta">纪录 · 9.0</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span class="ticker-item">绿竹影视新片速递：《潮汐档案》第二季完结篇上线</span>
+      <span class="ticker-item">专题更新：冬季暖心治愈片单已整理完成</span>
+      <span class="ticker-item">画质升级：4K 片源专区新增 46 部经典重映</span>
+      <span class="ticker-item">榜单刷新：都市现实题材连续三日占据热播前五</span>
+      <span class="ticker-item">短剧专区：单集 3 分钟、节奏紧凑的原创短剧集中上线</span>
+      <span class="ticker-item">绿竹影视新片速递：《潮汐档案》第二季完结篇上线</span>
+      <span class="ticker-item">专题更新：冬季暖心治愈片单已整理完成</span>
+      <span class="ticker-item">画质升级：4K 片源专区新增 46 部经典重映</span>
+      <span class="ticker-item">榜单刷新：都市现实题材连续三日占据热播前五</span>
+      <span class="ticker-item">短剧专区：单集 3 分钟、节奏紧凑的原创短剧集中上线</span>
+    </div>
+  </div>
+
+  <section class="section" id="featured" aria-labelledby="featuredTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">精选片单</span>
+        <h2 id="featuredTitle">绿竹影视编辑推荐：六部值得先看的作品</h2>
+        <p>以下片单由绿竹影视编辑按题材分布、口碑走势与观看舒适度综合挑选，覆盖电影、剧集与短剧三类，方便你按当下心情快速决定。每部作品都附有类型标签与一句话看点，点击卡片下方的按钮可以点赞或收藏，状态会在当前页面即时保留。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类型筛选片单">
+        <span class="hint">标签筛选：</span>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="short" aria-pressed="false">短剧</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-type="series" data-title="长夜微光">
+          <figure class="card-figure">
+            <img src="https://picsum.photos/seed/lvzhu-a1/720/450" alt="绿竹影视剧集《长夜微光》剧照：深夜街灯下的城市轮廓" loading="lazy">
+            <span class="badge">年度高分</span>
+          </figure>
+          <div class="card-body">
+            <h3>《长夜微光》</h3>
+            <p>单元式叙事，每一集聚焦一位夜班工作者，从急诊室到凌晨面包房，节奏克制、细节扎实，适合在安静时段慢慢看。</p>
+            <div class="card-tags"><span class="tag">单元剧</span><span class="tag">都市</span><span class="tag">治愈</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《长夜微光》">♥ <span class="n">128</span></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏《长夜微光》">☆ 收藏</button>
+              <span class="time">12 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="南岸邮差">
+          <figure class="card-figure">
+            <img src="https://picsum.photos/seed/lvzhu-a2/720/450" alt="绿竹影视电影《南岸邮差》画面：渡口边的旧自行车与江面晨雾" loading="lazy">
+            <span class="badge amber">编辑首选</span>
+          </figure>
+          <div class="card-body">
+            <h3>《南岸邮差》</h3>
+            <p>以一位沿江送件的老邮差为线索，串起小镇十年变迁。台词朴素，摄影构图讲究，适合喜欢现实主义题材的观众。</p>
+            <div class="card-tags"><span class="tag">现实题材</span><span class="tag">公路</span><span class="tag">长片</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《南岸邮差》">♥ <span class="n">96</span></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏《南岸邮差》">☆ 收藏</button>
+              <span class="time">118 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="short" data-title="绿竹物语">
+          <figure class="card-figure">
+            <img src="https://picsum.photos/seed/lvzhu-a3/720/450" alt="绿竹影视原创短剧《绿竹物语》画面：窗台上的绿植与阳光" loading="lazy">
+            <span class="badge">短剧专区</span>
+          </figure>
+          <div class="card-body">
+            <h3>《绿竹物语》</h3>
+            <p>短小的治愈系系列短剧，每集三分钟讲完一件小事，通勤路上看完一集刚刚好。绿竹影视短剧专区近期更新最频繁的一部。</p>
+            <div class="card-tags"><span class="tag">原创短剧</span><span class="tag">通勤</span><span class="tag">轻量</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《绿竹物语》">♥ <span class="n">212</span></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏《绿竹物语》">☆ 收藏</button>
+              <span class="time">40 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="潮汐档案">
+          <figure class="card-figure">
+            <img src="https://picsum.photos/seed/lvzhu-a4/720/450" alt="绿竹影视剧集《潮汐档案》剧照：海堤边的人物剪影" loading="lazy">
+            <span class="badge">完结</span>
+          </figure>
+          <div class="card-body">
+            <h3>《潮汐档案》</h3>
+            <p>双线时间结构的悬疑剧，围绕一件旧案展开调查。信息给得克制，适合喜欢自己拼线索的观众，建议按顺序观看。</p>
+            <div class="card-tags"><span class="tag">悬疑</span><span class="tag">双线叙事</span><span class="tag">完结</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《潮汐档案》">♥ <span class="n">157</span></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏《潮汐档案》">☆ 收藏</button>
+              <span class="time">16 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="守林人">
+          <figure class="card-figure">
+            <img src="https://picsum.photos/seed/lvzhu-a5/720/450" alt="绿竹影视纪录长片《守林人》画面：晨雾中的山林与木屋" loading="lazy">
+            <span class="badge">4K 画质</span>
+          </figure>
+          <div class="card-body">
+            <h3>《守林人》</h3>
+            <p>纪录长片，跟拍一位山林巡护者跨越四个季节的日常。画面质感突出，适合在大屏设备上观看，绿竹影视已提供 4K 片源。</p>
+            <div class="card-tags"><span class="tag">纪录</span><span class="tag">自然</span><span class="tag">4K</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《守林人》">♥ <span class="n">88</span></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏《守林人》">☆ 收藏</button>
+              <span class="time">92 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="第七码头">
+          <figure class="card-figure">
+            <img src="https://picsum.photos/seed/lvzhu-a6/720/450" alt="绿竹影视电影《第七码头》画面：夜色中的集装箱码头灯光" loading="lazy">
+            <span class="badge">新片速递</span>
+          </figure>
+          <div class="card-body">
+            <h3>《第七码头》</h3>
+            <p>紧凑的动作类型片，故事发生在一次跨夜运输任务之中，剪辑利落、时长友好，适合周末晚间放松观看。</p>
+            <div class="card-tags"><span class="tag">动作</span><span class="tag">节奏快</span><span class="tag">新片</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-label="点赞《第七码头》">♥ <span class="n">134</span></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏《第七码头》">☆ 收藏</button>
+              <span class="time">104 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有符合当前筛选条件的片目，换一个标签试试，或在站内搜索框输入关键词。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="channels" aria-labelledby="channelsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观影频道</span>
+        <h2 id="channelsTitle">按场景进入，绿竹影视的八个主题频道</h2>
+        <p>观影是有场景的：通勤十分钟、周末一整个下午、深夜只想安静一会儿，需要的片目完全不同。绿竹影视把片库按场景和题材重新组织成频道，你不需要先想清楚「看什么类型」，只要告诉平台「现在是什么时候」。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c1/600/400" alt="绿竹影视通勤短剧频道配图：地铁车窗与手机构图" loading="lazy"><span class="badge">3 分钟</span></figure>
+          <div class="card-body">
+            <h3>通勤短剧频道</h3>
+            <p>单集时长控制在三到八分钟，剧情推进快、冲突明确，适合在地铁或公交上断续看完一集。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c2/600/400" alt="绿竹影视周末长片频道配图：客厅投影与沙发一角" loading="lazy"><span class="badge">2 小时</span></figure>
+          <div class="card-body">
+            <h3>周末长片频道</h3>
+            <p>以两小时左右的故事长片为主，片源经过清晰度筛选，配套提供简短看点，减少挑片时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c3/600/400" alt="绿竹影视深夜治愈频道配图：台灯与窗外夜色" loading="lazy"><span class="badge">低刺激</span></figure>
+          <div class="card-body">
+            <h3>深夜治愈频道</h3>
+            <p>节奏舒缓、情绪温和的作品集中地，避免强刺激情节，适合睡前观看，音量与配色也更柔和。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c4/600/400" alt="绿竹影视悬疑单元频道配图：走廊尽头的门与低光" loading="lazy"><span class="badge">强逻辑</span></figure>
+          <div class="card-body">
+            <h3>悬疑单元频道</h3>
+            <p>单案独立成篇的悬疑剧集为主，一案一结不留尾，适合不想追长线的观众随时切入。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c5/600/400" alt="绿竹影视国风影像频道配图：庭院竹影与青瓦" loading="lazy"><span class="badge">东方美学</span></figure>
+          <div class="card-body">
+            <h3>国风影像频道</h3>
+            <p>以传统文化、古典题材与东方美学视觉为核心的片目集合，含剧情片与纪录作品两类。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c6/600/400" alt="绿竹影视亲子观影频道配图：客厅中的亲子观影场景" loading="lazy"><span class="badge">适龄筛选</span></figure>
+          <div class="card-body">
+            <h3>亲子观影频道</h3>
+            <p>按适龄区间整理动画与家庭题材片目，并提供内容说明，方便家长在播放前快速判断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c7/600/400" alt="绿竹影视高分重映频道配图：老式放映机与胶片" loading="lazy"><span class="badge">4K 重映</span></figure>
+          <div class="card-body">
+            <h3>高分重映频道</h3>
+            <p>口碑长期领先的经典片目集中呈现，配合 4K 重制片源，适合二刷与补看名作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="card-figure"><img src="https://picsum.photos/seed/lvzhu-c8/600/400" alt="绿竹影视纪录观察频道配图：山野航拍与沿途村落" loading="lazy"><span class="badge">真实记录</span></figure>
+          <div class="card-body">
+            <h3>纪录观察频道</h3>
+            <p>自然、人文与行业观察类纪录片，每部附有内容简介与画面亮点说明，适合深度观看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="kicker">平台亮点</span>
+          <h2 id="whyTitle">为什么观众会把绿竹影视放进收藏夹</h2>
+          <p>观影平台的差异往往不在片库大小，而在细节体验：页面是否耐看、找片是否费劲、播放是否稳定、信息是否准确。绿竹影视围绕这四点做了长期打磨，让每一次打开都尽可能接近「想看什么就能马上看到」。</p>
+          <ul class="checklist">
+            <li>片目信息分层清晰：类型、时长、分辨率与适龄说明集中展示，减少误点。</li>
+            <li>榜单与专题分离：热播榜反映近期热度，专题片单反映编辑视角，两者互不混淆。</li>
+            <li>播放页轻量设计：控制条简洁、字幕可调、清晰度可手动切换，弱网环境自动降档。</li>
+            <li>搜索支持片名、题材与关键词混合匹配，无结果时给出相近片目建议。</li>
+            <li>收藏与追更集中管理，跨设备同步记录观看进度，不必从头开始。</li>
+            <li>界面配色以竹青为基调，长时间浏览不易疲劳，移动端单手操作区域合理。</li>
+          </ul>
+        </div>
+        <figure class="split-figure">
+          <img src="https://picsum.photos/seed/lvzhu-why/900/675" alt="绿竹影视平台亮点示意：多设备同时播放影视内容的场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影视资讯</span>
+        <h2 id="newsTitle">绿竹影视近期动态与栏目更新</h2>
+        <p>这里汇总绿竹影视的片库更新、专题策划与功能升级记录，按时间倒序排列，方便你了解这一周平台发生了什么变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="date">2026.12.03</span>
+          <h3>冬季治愈片单完成第二轮补充</h3>
+          <p>绿竹影视在深夜治愈频道新增 18 部节奏舒缓的作品，并统一补充了时长与情绪强度说明，方便在睡前快速筛选。</p>
+        </li>
+        <li>
+          <span class="date">2026.11.28</span>
+          <h3>《潮汐档案》第二季完结篇上线</h3>
+          <p>悬疑单元频道同步更新完结标记，并新增「案件时间线」图文说明，帮助观众在观看后理清双线叙事中的关键节点。</p>
+        </li>
+        <li>
+          <span class="date">2026.11.21</span>
+          <h3>4K 重映专区扩容至 46 部</h3>
+          <p>高分重映频道完成本轮片源整理，经典片目的画面锐度与暗部层次有所提升，同时优化了大屏设备的播放缓冲策略。</p>
+        </li>
+        <li>
+          <span class="date">2026.11.14</span>
+          <h3>短剧专区上线「单集回顾」功能</h3>
+          <p>针对三分钟短剧的观剧习惯，绿竹影视短剧专区新增上集剧情回顾卡片，进入下一集前可快速回忆前情。</p>
+        </li>
+        <li>
+          <span class="date">2026.11.06</span>
+          <h3>搜索体验优化：模糊匹配与相近推荐</h3>
+          <p>站内搜索支持同音与相近词匹配，当输入片名出现错别字时，会在无结果提示中给出可能性最高的三条候选。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guideTitle">在绿竹影视挑片的三步法</h2>
+        <p>平台片目数量充足，反而容易挑花眼。下面这套流程来自绿竹影视编辑的日常使用习惯，平均三步就能确定今晚的观看清单。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>第一步：先定时长</h3>
+            <p>决定今晚有多少时间，比决定看什么更重要。绿竹影视在每张片目卡片上直接标注时长，先按 3 分钟、45 分钟或 2 小时三档缩小范围，再谈题材。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第二步：再定情绪</h3>
+            <p>想放松、想刺激、想被安慰，对应的是完全不同的频道。绿竹影视的频道命名以场景和情绪为线索，先在频道里挑，再在频道内挑片，效率更高。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第三步：看完留一条记录</h3>
+            <p>点赞与收藏会保留在当前页面，方便下次回来时快速续看。绿竹影视建议看完一部就标记一次，长期下来会形成一份属于自己的片单。</p>
+          </div>
+        </article>
+      </div>
+      <div class="cta-band" style="margin-top:2.2rem;">
+        <div>
+          <h2>现在就开始浏览绿竹影视片单</h2>
+          <p>把这份页面加入收藏，或把它复制给同样爱看片的朋友。绿竹影视的片单每天清晨更新一次，热播榜每周一刷新。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制页面链接</button>
+          <a class="btn btn-ghost" href="#featured">回到精选片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于绿竹影视的常见问题</h2>
+        <p>以下问题来自用户在实际使用中反馈较多的场景，点击即可展开查看说明，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">绿竹影视的片单多久更新一次？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片单每天清晨更新一次，热播榜每周一刷新，专题片单则按季节或主题不定期调整。纪录观察与国风影像频道的更新周期略长，但每次补充都会同步更新内容说明。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">在绿竹影视找片，搜索有什么技巧？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以直接输入片名全称或关键词，例如题材词或人物名。若输入存在错别字，搜索会在无结果时给出相近候选。也可以先到观影频道按场景缩小范围，再在频道内搜索。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">短剧专区与剧集栏目有什么区别？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短剧专区以单集三到八分钟的作品为主，节奏快、单集独立性强；剧集栏目则以常规单集时长和连续叙事为主。两者的筛选逻辑、更新频率与观剧节奏都不同，建议按可用时间选择。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会一直保留吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在当前页面浏览过程中，点赞与收藏的状态会立即生效并保留在本次会话里，方便你边看边整理。若刷新页面，状态会回到初始值，建议把重要片目同时记入自己的片单。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">弱网环境下播放会不会卡顿？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器会根据实时网络状况自动降档分辨率，也支持手动在清晰度菜单中切换。弱网时建议选择标清档位，并关闭后台其他占用带宽的应用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>绿竹影视</h4>
+        <p>绿竹影视是一个专注高清电影、电视剧与热门短剧的中文观影平台，以清晰的画质、稳定的播放与克制耐看的界面，为观众提供更高效的找片体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#channels">观影频道</a></li>
+          <li><a href="#why">平台亮点</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门频道</h4>
+        <ul>
+          <li><a href="#channels">通勤短剧频道</a></li>
+          <li><a href="#channels">周末长片频道</a></li>
+          <li><a href="#channels">深夜治愈频道</a></li>
+          <li><a href="#channels">高分重映频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助信息</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绿竹影视 · 高清电影电视剧在线观看与影视资源推荐平台</span>
+      <span>内容更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var noResult = document.getElementById('noResult');
+  function applyFilter(type){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (type === 'all') || card.getAttribute('data-type') === type;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var type = chip.getAttribute('data-filter');
+      applyFilter(type);
+      showToast('已切换到「' + (type === 'all' ? '全部' : chip.textContent) + '」片单');
+    });
+  });
+
+  /* ---------- 站内搜索前端过滤 ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  function runSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(kw === ''){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      var allChip = document.querySelector('.chip[data-filter="all"]');
+      if(allChip) allChip.setAttribute('aria-pressed','true');
+      applyFilter('all');
+      return;
+    }
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var match = title.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.textContent = visible === 0
+      ? '未找到包含「' + kw + '」的片目，可试试搜索「短剧」「悬疑」或「纪录」。'
+      : '';
+    noResult.classList.toggle('show', visible === 0);
+    if(visible > 0){
+      document.getElementById('featured').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('共找到 ' + visible + ' 部与「' + kw + '」相关的片目');
+    }else{
+      showToast('未找到匹配「' + kw + '」的片目');
+    }
+  }
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(runSearch, 260);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，感谢你的推荐' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var label = btn.getAttribute('aria-label').replace('收藏','');
+      btn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? ('已收藏' + label) : ('已取消收藏' + label));
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，快去分享给朋友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制，快去分享给朋友吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
